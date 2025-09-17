@@ -1,0 +1,23 @@
+export const Colors = {
+    primary:'#009CFF',
+    secondary:'#FF009C',
+    textWhite:'#FFFFFF',
+    textDark:'#3E4756', 
+    cardImageBg:'#ECECEC66',
+    cardTextColor:'#3E47568F',
+    cardButtonFill:'#F76D2FB2',
+    adds:{
+        levelOneBg:'#F2F3F2',
+        levelTwoBg:'#F17547', 
+    },
+    categories:{
+        meatBg:'#FF0000',
+        vegetablesBg:'#00FF00',
+        dairyBg:'#0000FF',
+        bakeryBg:'#FFFF00',
+        fishBg:'#FF00FF',
+        riceBg:'#C0C0C0',
+        cookingOilBg:'#95FF00',
+        cropsBg:'#B77250',
+    }
+}
